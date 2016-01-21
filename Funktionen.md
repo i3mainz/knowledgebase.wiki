@@ -15,7 +15,7 @@ Die Funktionen beziehen sich auf die knowledebase Demo des [mainzed](http://labe
 
 ## SPARQL
 * [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/sparql/index.htm)
-* Alle Projekete und Attribute sind RDF modelliert. Eine implementierte Schnittstelle ist ein SPARQL endpoint. Hier können alle Daten via SPARQL abgefragt werden.
+* Alle Projekete und Attribute sind RDF modelliert. Eine zur Zeit implementierte Schnittstelle ist ein SPARQL endpoint mit dem alle Daten via SPARQL abgefragt werden können.
 
 ## Statistik
 * [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/datavis/index.htm)
