@@ -1,6 +1,6 @@
 # Grundsatz
 
-Die Funktionen beziehen sich auf die knowledebase Demo des [mainzed](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/filter/).
+Die Funktionen beziehen sich auf die knowledebase Demo des [mainzed](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/).
 
 # Funktionsübersicht
 
