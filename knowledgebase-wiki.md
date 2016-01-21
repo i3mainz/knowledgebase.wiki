@@ -1,4 +1,4 @@
-# knowledgebase wiki
+# Inhalt
 
 1. [Technologie](Technologie)
 2. [Funktionen](Funktionen)
