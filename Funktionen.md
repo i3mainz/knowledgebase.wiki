@@ -4,8 +4,18 @@ Die Funktionen beziehen sich auf die knowledebase Demo des [mainzed](http://labe
 
 # Funktionsübersicht
 
-## Filterseite
+## Filterseite und Karte anzeigen / ausblenden
+* [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/filter)
 
-## Dateneingabe (input daten)
+## Dateneingabe
+* [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/input/index.htm)
 
 ## Datenbearbeitung
+* [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/modify/index.htm)
+
+## SPARQL
+* [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/sparql/index.htm)
+* Alle Projekete und Attribute sind RDF modelliert. Eine implementierte Schnittstelle ist ein SPARQL endpoint. Hier können alle Daten via SPARQL abgefragt werden.
+
+## Statistik
+* [Link](http://labeling.i3mainz.hs-mainz.de/mainzedknowledgebase/datavis/index.htm)
