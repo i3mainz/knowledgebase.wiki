@@ -1,4 +1,4 @@
-# Willkommen auf dem knowledgebase wiki
+# knowledgebase wiki
 
 1. [Technologie](Technologie)
 2. [Funktionen](Funktionen)
