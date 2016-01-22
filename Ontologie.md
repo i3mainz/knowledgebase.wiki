@@ -117,3 +117,7 @@ Ein mögliches Mapping könnte wie folgt aussehen:
   * https://semanticpublishing.wordpress.com/2013/06/27/frapo/
   * http://purl.org/cerif/frapo/
   * http://purl.org/spar/pro/
+* VIVO
+  * http://www.vivoweb.org/
+  * https://wiki.duraspace.org/display/VIVO/VIVO-ISF+Ontology
+  * http://vivoweb.org/sites/vivoweb.org/files/vivo-isf-public-1.6.owl
