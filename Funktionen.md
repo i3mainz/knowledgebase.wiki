@@ -13,7 +13,7 @@ Im linken Teil befinden sich die Ergebniskacheln mit ein paar Metainformationen.
 * [Link](http://labeling.i3mainz.hs-mainz.de/knowledgebase/input/index.htm)
 * Jeder Eintrag hat eine vordefinierte Anazhal an Attributen, welche vorhanden sein muss. Diese sind alle einzutragen. Der geographische Raum kann mit Hilfe einer Autovervollständigung getätigt werden, welche autmatischen Längen- und Breitengrad ermittelt. Als Hinweis der bereits in der Datenbank befindlichen Einträge werden Hinweise gezeigt. Die Felder Projektleitung, Projektpartner, Mitwirkende und Förderer können mir mehreren Werten belegt werden, Trennzeichen ist hierbei ein Semikolon. Mit Absenden der Daten werden auf dem Server Triples erzeugt und in den Triplestore geschrieben.
 
-![https://github.com/i3mainz/knowledgebase/blob/master/img/KB%20input.png]
+[[https://github.com/i3mainz/knowledgebase/blob/master/img/KB%20input.png]]
 
 ## Datenbearbeitung
 * [Link](http://labeling.i3mainz.hs-mainz.de/knowledgebase/modify/index.htm)
