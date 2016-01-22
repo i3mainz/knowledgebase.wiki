@@ -119,5 +119,6 @@ Ein mögliches Mapping könnte wie folgt aussehen:
   * http://purl.org/spar/pro/
 * VIVO
   * http://www.vivoweb.org/
+  * http://lov.okfn.org/dataset/lov/vocabs/vivo
   * https://wiki.duraspace.org/display/VIVO/VIVO-ISF+Ontology
   * http://vivoweb.org/sites/vivoweb.org/files/vivo-isf-public-1.6.owl
