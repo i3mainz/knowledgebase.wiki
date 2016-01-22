@@ -30,6 +30,43 @@ euroCRIS is a not-for-profit association with offices in The Hague, The Netherla
 
 # Mapping der Beispielattribute zu CERIF
 
+Ein mögliches Mapping könnte wie folgt aussehen:
+
+![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/knowledgebaseOntologie_CERIF.png)
+
+## Prefixes
+
+* @prefix cerif: <http://eurocris.org/ontologies/cerif/1.3#>
+* @prefix dc: <http://purl.org/dc/elements/1.1/>
+* @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+* @prefix semcerif: <http://www.eurocris.org/ontologies/semcerif/1.3/#>
+
+## Attribute
+
+* Projektname: `cerif:name`
+* ID: `cerif:internalIdentifier`
+* Akronym: `cerif:akronym`
+* Projektbeschreibung: `cerif:abstract`
+* Start[Jahr]: `cerif:startDate`
+* Ende[Jahr]: `cerif:endDate`
+* geogr. Raum: `dc:coverage`
+* Lat[Koordinate]: `geo:lat`
+* Lon[Koordinate]: `geo:lon`
+* Lizenz: `dc:rights`
+* Datentyp: `dc:format`
+* Disziplin: `dc:subject`
+* Epoche: `dc:date`
+* Projektleitung: `cerif:linksToPersion a cerif:Persion cerif:linksToEntity a cerif:Relationship cerif:role a semcerif:Head.`
+* Mitwirkende: `cerif:linksToPersion a cerif:Persion cerif:linksToEntity a cerif:Relationship cerif:role a semcerif:Head.`
+* Fördersumme[Euro]: `cerif:linksToFunding a cerif:Funding cerif:funding.`
+* Förderer: `cerif:linksToFunding a cerif:Funding cerif:name.`
+* Institut: `cerif:linksToOrganisationUnit a cerif:OrganisationUnit cerif:linksToEntity a cerif:Relationship cerif:role a semcerif:Organisation.`
+* Projektpartner: `cerif:linksToOrganisationUnit a cerif:OrganisationUnit cerif:linksToEntity a cerif:Relationship cerif:role a semcerif:Partner.`
+
+## Beipspiel-RDF
+
+![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/rdfexample.PNG)
+
 # Reales Mapping der Beispielattribute zu CERIF
 
 Das Mapping aller Attribute ist als komplex anzusehen. Für den Prototypen wurde die Ontologie daher vereinfacht und mit Attributen aus dem fixtiven Namespace cerifX ergänzt, sodass komplexere Modellierungen wie Personen, Organisationen und Förderer mit einem String abgebildet werden können.
@@ -48,25 +85,25 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 
 ## Attribute
 
-* Projektname: cerif:name
-* ID: cerif:internalIdentifier
-* Akronym: cerif:akronym
-* Projektbeschreibung: cerif:abstract
-* Start[Jahr]: cerif:startDate
-* Ende[Jahr]: cerif:endDate
-* geogr. Raum: dc:coverage
-* Lat[Koordinate]: geo:lat
-* Lon[Koordinate]: geo:lon
-* Lizenz: dc:rights
-* Datentyp: dc:format
-* Disziplin: dc:subject
-* Epoche: dc:date
-* Projektleitung: cerifX:head
-* Mitwirkende: cerifX:staff
-* Fördersumme[Euro]: cerif:funding
-* Förderer: cerifX:sponsor
-* Institut: cerifX:organisation
-* Projektpartner: cerifX:partner
+* Projektname: `cerif:name`
+* ID: `cerif:internalIdentifier`
+* Akronym: `cerif:akronym`
+* Projektbeschreibung: `cerif:abstract`
+* Start[Jahr]: `cerif:startDate`
+* Ende[Jahr]: `cerif:endDate`
+* geogr. Raum: `dc:coverage`
+* Lat[Koordinate]: `geo:lat`
+* Lon[Koordinate]: `geo:lon`
+* Lizenz: `dc:rights`
+* Datentyp: `dc:format`
+* Disziplin: `dc:subject`
+* Epoche: `dc:date`
+* Projektleitung: `cerifX:head`
+* Mitwirkende: `cerifX:staff`
+* Fördersumme[Euro]: `cerif:funding`
+* Förderer: `cerifX:sponsor`
+* Institut: `cerifX:organisation`
+* Projektpartner: `cerifX:partner`
 
 ## Beipspiel-RDF
 
