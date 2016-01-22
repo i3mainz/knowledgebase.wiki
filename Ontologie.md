@@ -38,15 +38,15 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 
 ![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/knowledgebaseOntologie.png)
 
-Prefixes:
+## Prefixes
 
 * @prefix cerif: <http://eurocris.org/ontologies/cerif/1.3#>
 * @prefix dc: <http://purl.org/dc/elements/1.1/>
-* @prefix: geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+* @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
 * @prefix cerifX: <http://eurocris.org/ontologies/cerifX/1.3#>
 * @prefix semcerif: <http://www.eurocris.org/ontologies/semcerif/1.3/#>
 
-Attribute:
+## Attribute
 
 * Projektname: cerif:name
 * ID: cerif:internalIdentifier
@@ -59,7 +59,8 @@ Attribute:
 * Lon[Koordinate]: geo:lon
 * Lizenz: dc:rights
 * Datentyp: dc:format
-* Disziplin/Epoche: dc:subject
+* Disziplin: dc:subject
+* Epoche: dc:date
 * Projektleitung: cerifX:head
 * Mitwirkende: cerifX:staff
 * Fördersumme[Euro]: cerif:funding
@@ -67,32 +68,9 @@ Attribute:
 * Institut: cerifX:organisation
 * Projektpartner: cerifX:partner
 
-Beipspiel-RDF:
+## Beipspiel-RDF
 
-@prefix cerif: <http://eurocris.org/ontologies/cerif/1.3#> .
-@prefix dc: <http://purl.org/dc/elements/1.1/> .
-@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
-@prefix cerifX: <http://eurocris.org/ontologies/cerifX/1.3#> .
-@prefix semcerif: <http://www.eurocris.org/ontologies/semcerif/1.3/#> .
-<http://labeling.i3mainz.hs-mainz.de/knowledgebase#project>
-	cerif:name "Projektname" ;
-	cerif:internalIdentifier "ID" ;
-	cerif:akronym "Akronym" ;
-	cerif:abstract "Projektbeschreibung" ;
-	cerif:startDate "2015"^^<http://www.w3.org/2001/XMLSchema#integer> ;
-	cerif:endDate "2016"^^<http://www.w3.org/2001/XMLSchema#integer> ;
-	dc:coverage "geogr. Raum" ;
-	geo:lat "0.0" ;
-	geo:lon "0.0" ;
-	dc:rights "Lizenz" ;
-	dc:format "Datentyp" ;
-	dc:subject "Disziplin" ;
-	cerifX:head "Projektleitung" ;
-	cerifX:staff "Mitwirkende" ;
-	cerif:funding "1000"^^<http://www.w3.org/2001/XMLSchema#integer> ;
-	cerifX:sponsor "Förderer" ;
-	cerifX:organisation "Institut" ;
-	cerifX:partner "Projektpartner".
+![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/rdfexample.PNG)
 
 # Weitere Ideen
 
