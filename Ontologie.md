@@ -46,6 +46,7 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 * Projektname: `cerif:name`
 * ID: `cerif:internalIdentifier`
 * Akronym: `cerif:akronym`
+* Website: `cerif:uri`
 * Projektbeschreibung: `cerif:abstract`
 * Start[Jahr]: `cerif:startDate`
 * Ende[Jahr]: `cerif:endDate`
@@ -88,6 +89,7 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 * Projektname: `cerif:name`
 * ID: `cerif:internalIdentifier`
 * Akronym: `cerif:akronym`
+* Website: `cerif:uri`
 * Projektbeschreibung: `cerif:abstract`
 * Start[Jahr]: `cerif:startDate`
 * Ende[Jahr]: `cerif:endDate`
