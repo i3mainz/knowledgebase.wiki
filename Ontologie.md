@@ -65,9 +65,9 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 
 ## Beipspiel-RDF
 
-![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/rdfexample.PNG)
+![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/rdfexample2.png)
 
-# Reales Mapping der Beispielattribute zu CERIF
+# Implementiertes Mapping der Beispielattribute zu CERIF
 
 Das Mapping aller Attribute ist als komplex anzusehen. Für den Prototypen wurde die Ontologie daher vereinfacht und mit Attributen aus dem fixtiven Namespace cerifX ergänzt, sodass komplexere Modellierungen wie Personen, Organisationen und Förderer mit einem String abgebildet werden können.
 
