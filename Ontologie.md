@@ -64,7 +64,7 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 * Institut: `cerif:linksToOrganisationUnit a cerif:OrganisationUnit cerif:linksToEntity a cerif:Relationship cerif:role a semcerif:Organisation.`
 * Projektpartner: `cerif:linksToOrganisationUnit a cerif:OrganisationUnit cerif:linksToEntity a cerif:Relationship cerif:role a semcerif:Partner.`
 
-## Beipspiel-RDF
+## Beispiel-RDF
 
 ![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/rdfexample2.png)
 
@@ -107,7 +107,7 @@ Ein mögliches Mapping könnte wie folgt aussehen:
 * Institut: `cerifX:organisation`
 * Projektpartner: `cerifX:partner`
 
-## Beipspiel-RDF
+## Beispiel-RDF
 
 ![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/rdfexample.PNG)
 
