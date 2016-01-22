@@ -28,6 +28,72 @@ euroCRIS is a not-for-profit association with offices in The Hague, The Netherla
 * http://eurocris.org/ontologies/cerif/1.3/
 * http://eurocris.org/ontologies/semcerif/1.3/
 
+# Mapping der Beispielattribute zu CERIF
+
+# Reales Mapping der Beispielattribute zu CERIF
+
+Das Mapping aller Attribute ist als komplex anzusehen. Für den Prototypen wurde die Ontologie daher vereinfacht und mit Attributen aus dem fixtiven Namespace cerifX ergänzt, sodass komplexere Modellierungen wie Personen, Organisationen und Förderer mit einem String abgebildet werden können.
+
+Ein mögliches Mapping könnte wie folgt aussehen:
+
+![](https://raw.githubusercontent.com/i3mainz/knowledgebase/master/img/knowledgebaseOntologie.png)
+
+Prefixes:
+
+* @prefix cerif: <http://eurocris.org/ontologies/cerif/1.3#>
+* @prefix dc: <http://purl.org/dc/elements/1.1/>
+* @prefix: geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+* @prefix cerifX: <http://eurocris.org/ontologies/cerifX/1.3#>
+* @prefix semcerif: <http://www.eurocris.org/ontologies/semcerif/1.3/#>
+
+Attribute:
+
+* Projektname: cerif:name
+* ID: cerif:internalIdentifier
+* Akronym: cerif:akronym
+* Projektbeschreibung: cerif:abstract
+* Start[Jahr]: cerif:startDate
+* Ende[Jahr]: cerif:endDate
+* geogr. Raum: dc:coverage
+* Lat[Koordinate]: geo:lat
+* Lon[Koordinate]: geo:lon
+* Lizenz: dc:rights
+* Datentyp: dc:format
+* Disziplin/Epoche: dc:subject
+* Projektleitung: cerifX:head
+* Mitwirkende: cerifX:staff
+* Fördersumme[Euro]: cerif:funding
+* Förderer: cerifX:sponsor
+* Institut: cerifX:organisation
+* Projektpartner: cerifX:partner
+
+Beipspiel-RDF:
+
+@prefix cerif: <http://eurocris.org/ontologies/cerif/1.3#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix cerifX: <http://eurocris.org/ontologies/cerifX/1.3#> .
+@prefix semcerif: <http://www.eurocris.org/ontologies/semcerif/1.3/#> .
+<http://labeling.i3mainz.hs-mainz.de/knowledgebase#project>
+	cerif:name "Projektname" ;
+	cerif:internalIdentifier "ID" ;
+	cerif:akronym "Akronym" ;
+	cerif:abstract "Projektbeschreibung" ;
+	cerif:startDate "2015"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+	cerif:endDate "2016"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+	dc:coverage "geogr. Raum" ;
+	geo:lat "0.0" ;
+	geo:lon "0.0" ;
+	dc:rights "Lizenz" ;
+	dc:format "Datentyp" ;
+	dc:subject "Disziplin" ;
+	cerifX:head "Projektleitung" ;
+	cerifX:staff "Mitwirkende" ;
+	cerif:funding "1000"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+	cerifX:sponsor "Förderer" ;
+	cerifX:organisation "Institut" ;
+	cerifX:partner "Projektpartner".
+
 # Weitere Ideen
 
 * FRAPO (basierend auf CERIF)
